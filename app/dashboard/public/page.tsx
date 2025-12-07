@@ -72,6 +72,8 @@ export default function PublicDirectoryPage() {
     return <div className="text-center py-12">Loading public notes...</div>;
   }
 
+  console.log("Rendering notes:", notes)
+
   return (
     <div className="space-y-6">
       <div>
@@ -149,6 +151,7 @@ export default function PublicDirectoryPage() {
         </div>
       ) : (
         <div className="grid gap-4">
+            
           {notes.map((note) => (
             <div
               key={note._id}
